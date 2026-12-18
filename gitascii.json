@@ -75,10 +75,15 @@
           "gmail",
           "linkedin",
           "x",
-          "github"
+          "github",
+          "youtube"
         ],
         "renderMode": "multi",
-        "showText": true
+        "showText": true,
+        "label_medium": "ChatGpt",
+        "label_email": "Claude",
+        "label_website": "Gemini",
+        "showIcons": true
       },
       "locked": false,
       "visible": true,
@@ -117,7 +122,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797576777192_fibgz",
-    "updatedAt": "2026-12-18T06:52:59.568Z"
+    "revision": "rev_1797577021623_mvrjf",
+    "updatedAt": "2026-12-18T06:57:04.051Z"
   }
 }
