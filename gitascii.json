@@ -1,4 +1,5 @@
 {
+  "username": "Harsh1-shahu",
   "widgets": [
     {
       "widgetId": "codeweb-retro-grid",
@@ -60,7 +61,7 @@
       "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 512
+        "y": 528
       },
       "size": {
         "width": 800,
@@ -96,5 +97,10 @@
     "themeMode": "dark",
     "templateStyle": "codeweb"
   },
-  "templateId": "codeweb"
+  "templateId": "codeweb",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797576554555_bnvi5",
+    "updatedAt": "2026-12-18T06:49:17.168Z"
+  }
 }
