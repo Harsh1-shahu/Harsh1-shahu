@@ -100,7 +100,7 @@
       },
       "size": {
         "width": 800,
-        "height": 192
+        "height": 240
       },
       "config": {},
       "locked": false,
@@ -122,7 +122,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797577021623_mvrjf",
-    "updatedAt": "2026-12-18T06:57:04.051Z"
+    "revision": "rev_1797577075718_iwjid",
+    "updatedAt": "2026-12-18T06:57:58.059Z"
   }
 }
