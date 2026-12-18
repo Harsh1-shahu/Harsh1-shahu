@@ -84,6 +84,23 @@
       "visible": true,
       "zIndex": 3,
       "instanceId": "widget_1797575879988_2"
+    },
+    {
+      "instanceId": "widget_e213a5c8-9adc-4a12-9c81-1eb44680bd37",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 580
+      },
+      "size": {
+        "width": 800,
+        "height": 192
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 4
     }
   ],
   "globalStyles": {
@@ -100,7 +117,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797576554555_bnvi5",
-    "updatedAt": "2026-12-18T06:49:17.168Z"
+    "revision": "rev_1797576777192_fibgz",
+    "updatedAt": "2026-12-18T06:52:59.568Z"
   }
 }
