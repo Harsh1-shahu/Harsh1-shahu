@@ -422,11 +422,68 @@
     <g transform="translate(0, 528)" id="widget-widget_1797575879988_2">
 
       
+        <style>
+          @keyframes svg-fade-in-widget_1797575879988_2-11 {
+            from { opacity: 0; }
+            to { opacity: 1; }
+          }
+          @keyframes svg-slide-up-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+          @keyframes svg-slide-down-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+          @keyframes svg-slide-left-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: translateX(12px); }
+            to { opacity: 1; transform: translateX(0); }
+          }
+          @keyframes svg-slide-right-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: translateX(-12px); }
+            to { opacity: 1; transform: translateX(0); }
+          }
+          @keyframes svg-zoom-in-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+          }
+          @keyframes svg-zoom-out-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: scale(1.1); }
+            to { opacity: 1; transform: scale(1); }
+          }
+          @keyframes svg-flip-x-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: perspective(400px) rotateX(90deg); }
+            to { opacity: 1; transform: perspective(400px) rotateX(0deg); }
+          }
+          @keyframes svg-flip-y-widget_1797575879988_2-11 {
+            from { opacity: 0; transform: perspective(400px) rotateY(90deg); }
+            to { opacity: 1; transform: perspective(400px) rotateY(0deg); }
+          }
+          @keyframes svg-glitch-widget_1797575879988_2-11 {
+            0% { opacity: 0; transform: skewX(10deg); }
+            20% { opacity: 0.8; transform: skewX(-10deg); }
+            40% { opacity: 0.5; transform: skewX(5deg); }
+            60% { opacity: 0.9; transform: skewX(0deg); }
+            100% { opacity: 1; }
+          }
+          @keyframes svg-scan-lines-widget_1797575879988_2-11 {
+            0% { opacity: 0; clip-path: inset(100% 0 0 0); }
+            100% { opacity: 1; clip-path: inset(0 0 0 0); }
+          }
+
+          #widget-widget_1797575879988_2 .anim-target {
+            animation-name: svg-zoom-in-widget_1797575879988_2-11;
+            animation-duration: 1500ms;
+            animation-timing-function: ease-out;
+            animation-fill-mode: both;
+          }
+        </style>
       
       
       
       
-    <svg width="800" height="44" viewBox="0 0 984 48" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+      
+    <svg width="800" height="44" viewBox="0 0 852 48" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
         
     <linearGradient id="grad-pill-github-10-2" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -440,7 +497,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-github-132-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-github-112-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -451,7 +508,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-github-246-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-github-214-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -462,7 +519,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-gmail-360-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-gmail-316-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -473,7 +530,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-linkedin-466-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-linkedin-418-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -484,7 +541,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-x-596-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-x-522-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#222222"></stop>
 <stop offset="50%" stop-color="#dddddd"></stop>
@@ -495,7 +552,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-github-750-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-github-650-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -506,7 +563,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-youtube-864-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-youtube-752-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -521,161 +578,129 @@
         
     <g id="pill-github-10-2">
       <!-- Outer rotating gradient border -->
-      <rect x="10" y="2" width="110" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-10-2)" stroke-width="1.8" />
+      <rect x="10" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-10-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="11" y="3" width="108" height="42" rx="21" ry="21" fill="#141414" />
+      <rect class="anim-target" x="11" y="3" width="88" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 0ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="11" y="3" width="108" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="11" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 19ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(24, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z"/>
-        </svg>
-      </g>
-      <text x="50" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">ChatGpt</text>
+      
+      <text class="anim-target" x="55" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 38ms; transform-origin: center;">ChatGpt</text>
     </g>
   
 
-    <g id="pill-github-132-2">
+    <g id="pill-github-112-2">
       <!-- Outer rotating gradient border -->
-      <rect x="132" y="2" width="102" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-132-2)" stroke-width="1.8" />
+      <rect x="112" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-112-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="133" y="3" width="100" height="42" rx="21" ry="21" fill="#141414" />
+      <rect class="anim-target" x="113" y="3" width="88" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 56ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="133" y="3" width="100" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="113" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 75ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(146, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z"/>
-        </svg>
-      </g>
-      <text x="172" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Claude</text>
+      
+      <text class="anim-target" x="157" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 94ms; transform-origin: center;">Claude</text>
     </g>
   
 
-    <g id="pill-github-246-2">
+    <g id="pill-github-214-2">
       <!-- Outer rotating gradient border -->
-      <rect x="246" y="2" width="102" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-246-2)" stroke-width="1.8" />
+      <rect x="214" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-214-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="247" y="3" width="100" height="42" rx="21" ry="21" fill="#141414" />
+      <rect class="anim-target" x="215" y="3" width="88" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 113ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="247" y="3" width="100" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="215" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 131ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(260, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z"/>
-        </svg>
-      </g>
-      <text x="286" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Gemini</text>
+      
+      <text class="anim-target" x="259" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 150ms; transform-origin: center;">Gemini</text>
     </g>
   
 
-    <g id="pill-gmail-360-2">
+    <g id="pill-gmail-316-2">
       <!-- Outer rotating gradient border -->
-      <rect x="360" y="2" width="94" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-gmail-360-2)" stroke-width="1.8" />
+      <rect x="316" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-gmail-316-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="361" y="3" width="92" height="42" rx="21" ry="21" fill="#331010" />
+      <rect class="anim-target" x="317" y="3" width="88" height="42" rx="21" ry="21" fill="#331010"  style="animation-delay: 169ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="361" y="3" width="92" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="317" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 188ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(374, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#EA4335" d="M1.5 4.5v9a1.5 1.5 0 0 0 1.5 1.5h1.5V8.25L9 11.25l4.5-3v6.75H15a1.5 1.5 0 0 0 1.5-1.5v-9L9 8.25 1.5 4.5z"/><path fill="#FBBC05" d="M16.5 4.5V3A1.5 1.5 0 0 0 15 1.5h-1.5L9 4.5l4.5 3.75 3-3.75z"/><path fill="#4285F4" d="M1.5 4.5l3 3.75L9 4.5 4.5 1.5H3A1.5 1.5 0 0 0 1.5 3v1.5z"/>
-        </svg>
-      </g>
-      <text x="400" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">Gmail</text>
+      
+      <text class="anim-target" x="361" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 206ms; transform-origin: center;">Gmail</text>
     </g>
   
 
-    <g id="pill-linkedin-466-2">
+    <g id="pill-linkedin-418-2">
       <!-- Outer rotating gradient border -->
-      <rect x="466" y="2" width="118" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-linkedin-466-2)" stroke-width="1.8" />
+      <rect x="418" y="2" width="92" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-linkedin-418-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="467" y="3" width="116" height="42" rx="21" ry="21" fill="#002244" />
+      <rect class="anim-target" x="419" y="3" width="90" height="42" rx="21" ry="21" fill="#002244"  style="animation-delay: 225ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="467" y="3" width="116" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="419" y="3" width="90" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 244ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(480, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#0A66C2" d="M2.5 3.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-1.5 2h3v11h-3v-11zm5 0h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8v6.4h-3v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-3v-11z"/>
-        </svg>
-      </g>
-      <text x="506" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">LinkedIn</text>
+      
+      <text class="anim-target" x="464" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 263ms; transform-origin: center;">LinkedIn</text>
     </g>
   
 
-    <g id="pill-x-596-2">
+    <g id="pill-x-522-2">
       <!-- Outer rotating gradient border -->
-      <rect x="596" y="2" width="142" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-x-596-2)" stroke-width="1.8" />
+      <rect x="522" y="2" width="116" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-x-522-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="597" y="3" width="140" height="42" rx="21" ry="21" fill="#101010" />
+      <rect class="anim-target" x="523" y="3" width="114" height="42" rx="21" ry="21" fill="#101010"  style="animation-delay: 281ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="597" y="3" width="140" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="523" y="3" width="114" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 300ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(610, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#ffffff" d="M13.2 2h2.5l-5.4 6.2L16.6 16h-5l-3.9-5.1L3.2 16H.7l5.8-6.6L.4 2h5.1l3.5 4.7L13.2 2zm-.9 12.5h1.4L4.8 3.4H3.3l9 11.1z"/>
-        </svg>
-      </g>
-      <text x="636" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">X / Twitter</text>
+      
+      <text class="anim-target" x="580" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 319ms; transform-origin: center;">X / Twitter</text>
     </g>
   
 
-    <g id="pill-github-750-2">
+    <g id="pill-github-650-2">
       <!-- Outer rotating gradient border -->
-      <rect x="750" y="2" width="102" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-750-2)" stroke-width="1.8" />
+      <rect x="650" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-650-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="751" y="3" width="100" height="42" rx="21" ry="21" fill="#141414" />
+      <rect class="anim-target" x="651" y="3" width="88" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 338ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="751" y="3" width="100" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="651" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 356ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(764, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z"/>
-        </svg>
-      </g>
-      <text x="790" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">GitHub</text>
+      
+      <text class="anim-target" x="695" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 375ms; transform-origin: center;">GitHub</text>
     </g>
   
 
-    <g id="pill-youtube-864-2">
+    <g id="pill-youtube-752-2">
       <!-- Outer rotating gradient border -->
-      <rect x="864" y="2" width="110" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-youtube-864-2)" stroke-width="1.8" />
+      <rect x="752" y="2" width="90" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-youtube-752-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect x="865" y="3" width="108" height="42" rx="21" ry="21" fill="#3b0d0d" />
+      <rect class="anim-target" x="753" y="3" width="88" height="42" rx="21" ry="21" fill="#3b0d0d"  style="animation-delay: 394ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect x="865" y="3" width="108" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)" />
+      <rect class="anim-target" x="753" y="3" width="88" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 413ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(878, 15) scale(1)">
-        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path fill="#FF0000" d="M16.5 5.5s-.2-1.2-.7-1.7c-.7-.7-1.4-.7-1.8-.8C11.5 2.8 9 2.8 9 2.8s-2.5 0-5 .2c-.4.1-1.1.1-1.8.8-.5.5-.7 1.7-.7 1.7S1.3 7 1.3 8.4v1.2c0 1.4.2 2.9.2 2.9s.2 1.2.7 1.7c.7.7 1.6.7 2 .8 1.5.1 4.8.2 4.8.2s2.5 0 5-.2c.4-.1 1.1-.1 1.8-.8.5-.5.7-1.7.7-1.7s.2-1.5.2-2.9V8.4c0-1.4-.2-2.9-.2-2.9zM7.5 11V6.5l4.5 2.25L7.5 11z"/>
-        </svg>
-      </g>
-      <text x="904" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2">YouTube</text>
+      
+      <text class="anim-target" x="797" y="29" text-anchor="middle" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 431ms; transform-origin: center;">YouTube</text>
     </g>
   
       </g>

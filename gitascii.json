@@ -50,7 +50,8 @@
           "threejs"
         ],
         "animationType": "slide-up",
-        "animationPreviewKey": 9
+        "animationPreviewKey": 9,
+        "displayMode": "both"
       },
       "locked": false,
       "visible": true,
@@ -101,7 +102,9 @@
         "label_medium": "ChatGpt",
         "label_email": "Claude",
         "label_website": "Gemini",
-        "showIcons": true
+        "showIcons": false,
+        "animationType": "zoom-in",
+        "animationPreviewKey": 11
       },
       "locked": false,
       "visible": true,
@@ -123,7 +126,7 @@
   "templateId": "codeweb",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797578988450_4fpyl",
-    "updatedAt": "2026-12-18T07:29:51.365Z"
+    "revision": "rev_1797579471115_yh0ue",
+    "updatedAt": "2026-12-18T07:37:54.810Z"
   }
 }
